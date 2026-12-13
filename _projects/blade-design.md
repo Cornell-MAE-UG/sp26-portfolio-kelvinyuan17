@@ -39,7 +39,7 @@ We developed a MATLAB model using blade element momentum theory to predict aerod
 
 ## Testing and Results
 
-The assembled rotor was tested in a wind tunnel at three wind speeds, where we varied braking torque and recorded rotational speed and mechanical power. The turbine achieved a maximum measured power of 0.511 W at 1,815 RPM within the design speed limit. Comparing experimental results against numerical predictions revealed limitations in the aerodynamic model, highlighting the importance of representative input data and physical testing in the design process.
+The assembled rotor was tested in a wind tunnel at three wind speeds, where we varied braking torque and recorded rotational speed and mechanical power. The turbine achieved a maximum measured power of 0.511 W at 1,815 RPM. Comparing experimental results against numerical predictions revealed limitations in the aerodynamic model, highlighting the importance of representative input data and physical testing in the design process.
 
 ![Measured mechanical power versus rotational speed and interpolated power versus wind speed]({{ '/assets/images/blade-power-results.png' | relative_url }})
 
