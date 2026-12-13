@@ -14,6 +14,14 @@ img {
     display: block;
     margin: 15px auto;
 }
+
+img.project-image {
+    float: none !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto;
+    margin: 15px auto !important;
+}
 </style>
 
 
