@@ -7,7 +7,15 @@ imagealt: "Blade CAD dimensions and assembled three-bladed turbine prototype"
 technologies: [MATLAB, CAD, Aerodynamic Modeling, Structural Analysis, Additive Manufacturing, Experimental Testing]
 ---
 
-*Cornell University | MAE 4272 – Fluids and Heat Transfer Laboratory*
+<style>
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+}
+</style>
+
 
 ## Project Overview
 
